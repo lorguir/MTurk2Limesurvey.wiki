@@ -22,12 +22,16 @@ For example the link is `https://example.com/index.php?r=survey/index&sid=521424
 
 	`document.write('<a href="https://example.com/index.php?r=survey/index&sid=521424&newtest=Y&521424X3X34=' + usernameFromParamString + '" target="_blank">1. Begin Survey Here</a>');`
 
+### Testing
 To test it out, unhide the question and prefill the answer as some random number (in this case _666_)
 
 	https://example.com/index.php?r=survey/index&sid=521424&newtest=Y&521424X3X34=666
 
 Go to the link and you should see _666_ as the answer to the workerID question. Remember to hide the question back after testing.
 
+workerID should show up in the response as well (survey needs to be activated).
+
+### Note
 _Optional_: If your survey is multi-language, you'll need to specify the language in the link by appending `&lang=[language_code]`
 e.g. English survey,
 
