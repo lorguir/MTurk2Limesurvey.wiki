@@ -37,7 +37,7 @@ Go to the link and you should see _666_ as the answer to the workerID question.
 
 ![](https://i.imgur.com/dVtxirB.png)
 
-workerID should show up in the response as well (survey needs to be activated).
+workerID should show up in the response as well (survey needs to be activated before testing).
 
 ![](https://i.imgur.com/i0yq0te.png)
 
