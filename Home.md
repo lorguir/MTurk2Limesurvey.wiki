@@ -1,4 +1,4 @@
-This guide is based on [Lime Survey](https://www.limesurvey.org/) v3.5.0
+This guide is based on [LimeSurvey](https://www.limesurvey.org/) v3.5.0
 
 * How to capture the [workerID](https://github.com/lorguir/MTurk2Limesurvey/wiki/workerID)
 * How to generate (and save) the [completion code](https://github.com/lorguir/MTurk2Limesurvey/wiki/Completion-Code)
