@@ -14,7 +14,7 @@ _Optional_: If you want to double-check the SGQA,
 
 ![](https://i.imgur.com/VqteOp3.png)
 
-2. Append the following the line, `The SGQA identifier of this question is {SGQ}`
+2. Append the following the line, `The SGQA identifier of this question is {SGQ}`. (Remove the line after testing)
 
 ![](https://i.imgur.com/414YVDo.png)
 
