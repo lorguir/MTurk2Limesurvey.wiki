@@ -28,7 +28,7 @@
 ![](https://i.imgur.com/NW4mQfr.png)
 
 ### Testing
-To test it out, simply complete a survey and the completion code should show up in the response (survey needs to be activated).
+To test it out, simply complete a survey and the completion code should show up in the response (survey needs to be activated before testing).
 
 ![](https://i.imgur.com/i0yq0te.png)
 
