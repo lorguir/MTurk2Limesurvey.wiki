@@ -1,5 +1,5 @@
 ### Introduction
-Capture the Mechanical Turk/mTurk workerID by prefilling it as an 'answer' to a hidden question of your survey. When the worker/participant click the link (of your survey) in [MTurk2Limesurvey.html](https://github.com/lorguir/MTurk2Limesurvey/blob/master/MTurk2Limesurvey.html), it will append the workerID at the end of the URL.
+Capture the Mechanical Turk/mTurk workerID by prefilling it as an 'answer' to a hidden question of your survey. When the worker/participant opens the link (of your survey) in [MTurk2Limesurvey.html](https://github.com/lorguir/MTurk2Limesurvey/blob/master/MTurk2Limesurvey.html), it will append the workerID at the end of the URL.
 
 Prefilling answer follows to the format (more info [here](https://manual.limesurvey.org/Workarounds:_Survey_behaviour#Prefilling_survey_answers_using_the_survey_URL)),
 
@@ -12,7 +12,13 @@ The first thing to do is to create a question.
 ### Instruction
 1. Create a new **Short free text** question.
 
-2. Make sure you hide the question by setting `Display > Always hide this question:` to **Off**
+![](https://i.imgur.com/r5e2Zfr.png)
+
+![](https://i.imgur.com/XFr56F4.png)
+
+2. Hide the question by setting `Display > Always hide this question:` to **On**
+
+![](https://i.imgur.com/AgHcJeA.png)
 
 3. Grab the [SURVEY_ID](https://github.com/lorguir/MTurk2Limesurvey/wiki/SURVEY_ID) and [SGQA](https://github.com/lorguir/MTurk2Limesurvey/wiki/SGQA-identifier) identifier of the newly-created question (refer to the links for instruction).
 
@@ -23,16 +29,26 @@ For example the link is `https://example.com/index.php?r=survey/index&sid=521424
 	`document.write('<a href="https://example.com/index.php?r=survey/index&sid=521424&newtest=Y&521424X3X34=' + usernameFromParamString + '" target="_blank">1. Begin Survey Here</a>');`
 
 ### Testing
-To test it out, unhide the question and prefill the answer as some random number (in this case _666_)
+To test it out, unhide (remember to hide it back after testing) the question and prefill the answer as some random number (in this case _666_)
 
 	https://example.com/index.php?r=survey/index&sid=521424&newtest=Y&521424X3X34=666
 
-Go to the link and you should see _666_ as the answer to the workerID question. Remember to hide the question back after testing.
+Go to the link and you should see _666_ as the answer to the workerID question. 
+
+![](https://i.imgur.com/dVtxirB.png)
 
 workerID should show up in the response as well (survey needs to be activated).
 
+![](https://i.imgur.com/i0yq0te.png)
+
 ### Note
-_Optional_: If your survey is multi-language, you'll need to specify the language in the link by appending `&lang=[language_code]`
+As not to confuse the participants, go to the survey `Settings > Presentation > Show "There are X questions in this survey"`, toggle it to **Off**.
+
+![](https://i.imgur.com/akvGcvj.png)
+
+![](https://i.imgur.com/vLIN79S.png)
+
+_Optional_: If your survey is multi-language, you'll need to specify the language in the URL by appending `&lang=[language_code]`
 e.g. English survey,
 
 	https://example.com/index.php?r=survey/index&sid=521424&newtest=Y&lang=en&521424X3X34=666
