@@ -1,3 +1,4 @@
+### Introduction
 Capture the Mechanical Turk/mTurk workerID by prefilling it as an 'answer' to a hidden question of your survey. When the worker/participant click the link (of your survey) in [MTurk2Limesurvey.html](https://github.com/lorguir/MTurk2Limesurvey/blob/master/MTurk2Limesurvey.html), it will append the workerID at the end of the URL.
 
 Prefilling answer follows to the format (more info [here](https://manual.limesurvey.org/Workarounds:_Survey_behaviour#Prefilling_survey_answers_using_the_survey_URL)),
@@ -6,8 +7,9 @@ Prefilling answer follows to the format (more info [here](https://manual.limesur
 
 where [SURVEY_ID](https://github.com/lorguir/MTurk2Limesurvey/wiki/SURVEY_ID) is a shortcut to your survey and [SGQA](https://github.com/lorguir/MTurk2Limesurvey/wiki/SGQA-identifier) is a shortcut to the (hidden) question (refer to the links for instruction).
 
-The first thing to do is to create a question,
+The first thing to do is to create a question.
 
+### Instruction
 1. Create a new **Short free text** question.
 
 2. Make sure you hide the question by setting `Display > Always hide this question:` to **Off**
