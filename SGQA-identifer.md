@@ -1,1 +1,0 @@
-The [SGQA](https://manual.limesurvey.org/SGQA_identifier) (Survey/Group/Question/Answer) identifier is a shortcut to the answer of a question. Every survey, group and question you are creating gets a unique number assigned in your database.
