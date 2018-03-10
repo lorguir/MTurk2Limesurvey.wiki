@@ -1,3 +1,4 @@
+### Instruction
 1. Create a new **Equation** question.
 
 2. Set the question **Code** as `PIN` and **Question** as `Your completion code is: {PIN}`.
@@ -11,3 +12,6 @@
 5. Save and close the question.
 
 6. Go to the survey `Settings > Test elements`,  append `Your completion code is: {PIN}` to the **End message** (along with your other message).
+
+### Testing
+To test it out, simply complete a survey and the completion code should show up in the response (survey needs to be activated).
