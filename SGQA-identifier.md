@@ -1,6 +1,6 @@
 The [SGQA](https://manual.limesurvey.org/SGQA_identifier) (Survey/Group/Question/Answer) identifier (in this case) is a shortcut of a question. Every survey, group and question you are creating gets a unique number assigned in your database.
 
-SGQA identifier is formatted as `{SURVEY_ID}X{GROUP_ID}X{QUESTION_ID}` e.g. _52142X3X34_
+SGQA identifier is formatted as `[SURVEY_ID]X[GROUP_ID]X[QUESTION_ID]` e.g. _52142X3X34_
 
 SGQA identifier of a question can be identified by first clicking on on the desired question, **Question summary** will display. Then l# ocate the ID as shown by the following example, 
 
