@@ -22,11 +22,11 @@ The first thing to do is to create a question.
 
 3. Grab the [SURVEY_ID](https://github.com/lorguir/MTurk2Limesurvey/wiki/SURVEY_ID) and [SGQA](https://github.com/lorguir/MTurk2Limesurvey/wiki/SGQA-identifier) identifier of the newly-created question (refer to the links for instruction).
 
-4. Modify the URL (without the `[PREFILLED_ANSWER_HERE]`) in ([line 30](https://github.com/lorguir/MTurk2Limesurvey/blob/53c4b1c1084dc05bff83cd3262a94bb8d9404a1e/MTurk2Limesurvey.html#L30)) of [MTurk2Limesurvey.html](https://github.com/lorguir/MTurk2Limesurvey/blob/master/MTurk2Limesurvey.html)
+4. Modify the URL (without the `[PREFILLED_ANSWER_HERE]`) in [line 64](https://github.com/lorguir/MTurk2Limesurvey/blob/d980af3131eae30607eb7fdf6d28ac049057e8b2/MTurk2Limesurvey.html#L64) of [MTurk2Limesurvey.html](https://github.com/lorguir/MTurk2Limesurvey/blob/master/MTurk2Limesurvey.html)
 
 For example the link is `https://example.com/index.php?r=survey/index&sid=521424&newtest=Y&521424X3X34=`
 
-	`document.write('<a href="https://example.com/index.php?r=survey/index&sid=521424&newtest=Y&521424X3X34=' + usernameFromParamString + '" target="_blank">1. Begin Survey Here</a>');`
+	document.write('<a href="https://example.com/index.php?r=survey/index&sid=521424&newtest=Y&521424X3X34=' + usernameFromParamString + '" target="_blank">Click here to begin survey</a>');
 
 ### Testing
 To test it out, unhide (remember to hide it back after testing) the question and prefill the answer as some random number (in this case _666_)
