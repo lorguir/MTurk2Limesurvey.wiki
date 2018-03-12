@@ -42,11 +42,11 @@ workerID should show up in the response as well (survey needs to be activated be
 ![](https://i.imgur.com/i0yq0te.png)
 
 ### Note
-As not to confuse the participants, go to the survey `Settings > Presentation > Show "There are X questions in this survey"`, toggle it to **Off**.
+As not to confuse the participants, go to the survey `Settings > Presentation`, toggle Show "There are X questions in this survey"` and `Show progress bar` to **Off**.
 
 ![](https://i.imgur.com/akvGcvj.png)
 
-![](https://i.imgur.com/vLIN79S.png)
+![](https://i.imgur.com/MjyJrL4.png)
 
 _Optional_: If your survey is multi-language, you'll need to specify the language in the URL by appending `&lang=[language_code]`
 e.g. English survey,
