@@ -33,8 +33,8 @@ To test it out, simply complete a survey and the completion code should show up 
 ![](https://i.imgur.com/i0yq0te.png)
 
 ### Note
-As not to confuse the participants, go to the survey `Settings > Presentation > Show "There are X questions in this survey"`, toggle it to **Off**.
+As not to confuse the participants, go to the survey `Settings > Presentation`, toggle Show "There are X questions in this survey"` and `Show progress bar` to **Off**.
 
 ![](https://i.imgur.com/akvGcvj.png)
 
-![](https://i.imgur.com/vLIN79S.png)
+![](https://i.imgur.com/MjyJrL4.png)
